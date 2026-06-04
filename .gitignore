@@ -1,0 +1,16 @@
+# Secrets — never commit this
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node
+node_modules/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
